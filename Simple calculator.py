@@ -1,6 +1,6 @@
 
 num1 = int(input("Enter your first number: "))
-num2 = int(input("Enter your second number: "))
+num2 = int(input("Enter your second number: ")))
 
 print("1. Addition")
 print("2. Subtraction")
